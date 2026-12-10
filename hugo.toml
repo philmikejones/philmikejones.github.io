@@ -1,0 +1,4 @@
+baseURL = 'https://philmikejones.github.io/'
+locale = 'en-gb'
+title = 'Phil Mike Jones'
+theme = 'nuno'
