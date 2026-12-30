@@ -1,7 +1,12 @@
 baseurl = "https://philmikejones.github.io"
+publishDir = "docs/"
 DefaultContentLanguage = "en"
 title = "Phil Mike Jones"
 enableGitInfo = false  # enable for last modified time
+
+[build]
+  [build.cleanDestinationDir]
+    enable = true
 
 [[module.imports]]
    path = "beautifulhugo"
