@@ -1,1 +1,5 @@
 .hugo_build.lock
+
+# Ignore rendered files; build from Github Actions
+docs/
+public/
