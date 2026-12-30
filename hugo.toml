@@ -6,6 +6,10 @@ enableGitInfo = false  # enable for last modified time
 [[module.imports]]
    path = "beautifulhugo"
 
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
+
 [pagination]
   pagerSize = 5
 
