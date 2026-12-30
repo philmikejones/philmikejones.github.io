@@ -170,14 +170,21 @@ enableGitInfo = false  # enable for last modified time
     inline = [['\(', '\)']]
 
 [[menu.main]]
+    identifier = "home"
+    name = "Home"
+    url = "https://philmikejones.github.io"
+    weight = 1
+
+[[menu.main]]
     identifier = "notes"
     name = "Notes"
-    weight = 1
+    url = "notes/"
+    weight = 2
 
 # [[menu.main]]
 #     parent = "notes"
 #     name = "Configuration"
-#     url = "page/configuration/"
+#     url = "notes/"
 #     weight = 1
 
 [[menu.main]]
@@ -185,7 +192,7 @@ enableGitInfo = false  # enable for last modified time
     name = "Stats101\u2197"
     post = '<i class="fas fa-external-link-alt fa-xs" style="margin-left: 4px;"></i>'
     url = "https://philmikejones.github.io/stats101/"
-    weight = 2
+    weight = 3
 
 [[menu.main]]
     name = "About"
