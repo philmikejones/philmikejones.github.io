@@ -59,6 +59,9 @@ enableGitInfo = false  # enable for last modified time
 #   [HTTPCache.cache.for]
 #     includes = ["**"]
 
+[Search]
+  enable = true
+
 [Params]
   # subtitle = ""
   # mainSections = ["post", "recipe"]
@@ -88,6 +91,8 @@ enableGitInfo = false  # enable for last modified time
   [Params.search]
     # Defaults to "hugo" when native search is enabled, or "fuse" otherwise.
     # Set provider to "fuse", "hugo", or "none" to override this choice.
+    enable = true
+    provider = "hugo"
 
 [[Params.bigimg]]
   src = "/img/triangle.jpg"
