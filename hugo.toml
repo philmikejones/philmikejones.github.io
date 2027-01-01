@@ -1,7 +1,7 @@
 baseurl = "https://philmikejones.github.io"
 DefaultContentLanguage = "en"
 title = "Phil Mike Jones"
-enableGitInfo = false  # enable for last modified time
+enableGitInfo = true  # enable for last modified time
 
 [[module.imports]]
    path = "beautifulhugo"
@@ -18,11 +18,11 @@ enableGitInfo = false  # enable for last modified time
 # [frontmatter]
 #   lastmod = [":git", "lastmod", "date"]
 
-#[Services]
-#  [Services.Disqus]
-#    # Shortname = "XXX"
-#  [Services.googleAnalytics]
-#    # id = "XXX"
+# [Services]
+#   [Services.Disqus]
+#     # Shortname = "XXX"
+#   [Services.googleAnalytics]
+#     # id = "XXX"
 
 [taxonomies]
   category = "categories"
