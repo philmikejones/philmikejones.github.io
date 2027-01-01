@@ -18,16 +18,24 @@ Most recently I have been:
 
 - Senior Lecturer in Social Research at the University of Derby (where I also chaired the ethics committee for the School of Business, Law, and Social Sciences).
 - Postdoctoral researcher on the "[Long-term impacts of 'Thatcherism': crime, politics and inequality](https://www.derby.ac.uk/research/showcase/thatcherism-and-crime/)" project.
-- Prior to completing my PhD I worked as a researcher in local government.
+- Prior to completing my PhD I worked as a researcher in local government. I've also worked as a researcher in the private sector and for charities.
 
 
 ## PhD
 
 I have a PhD in human geography from the University of Sheffield (2018).
-My thesis is entitled, 'A Spatial Microsimulation Analysis of Health Inequalities and Health Resilience'. 
-I was supervised by Professors [Dimitris Ballas](https://www.rug.nl/staff/d.ballas/cv?lang=en) and [Liddy Goyder](https://www.sheffield.ac.uk/scharr/sections/ph/staff/profiles/liddy), with support from [Doncaster Metropolitan Borough Council](http://www.doncaster.gov.uk/), especially Laurie Mott.
 
-You can [read the manuscript](http://etheses.whiterose.ac.uk/id/eprint/19283) or [view the source code](https://github.com/philmikejones/thesis).
+My thesis is entitled, *[A Spatial Microsimulation Analysis of Health Inequalities and Health Resilience](http://etheses.whiterose.ac.uk/id/eprint/19283)*.
+You can also read the [source code for my thesis](https://github.com/philmikejones/thesis).
+
+I was supervised by:
+
+- Professor [Dimitris Ballas](https://www.rug.nl/staff/d.ballas/cv?lang=en),
+- Professor [Liddy Goyder](https://www.sheffield.ac.uk/scharr/sections/ph/staff/profiles/liddy),
+- and supported by [Doncaster Metropolitan Borough Council](http://www.doncaster.gov.uk/), especially Laurie Mott.
+
+As part of my PhD I wrote the [rakeR R package](https://cran.r-project.org/package=rakeR) to aid with spatial microsimulation.
+
 
 ### Previous Education
 
@@ -46,7 +54,6 @@ You can see my publications on my [ORCiD profile](https://orcid.org/0000-0001-51
 - I specialise in quantitative and spatial data analysis in the social sciences.
 - I am an [ONS Accredited Researcher](https://uksa.statisticsauthority.gov.uk/digitaleconomyact-research-statistics/better-useofdata-for-research-information-for-researchers/list-of-accredited-researchers-and-research-projects-under-the-research-strand-of-the-digital-economy-act/), accreditation number 50772.
 - I have over a decade of experience using R, Python, and QGIS for my work.
-- I've authored some [packages](https://github.com/philmikejones), most notably [rakeR](https://cran.r-project.org/package=rakeR) for simulating spatial data. 
 
 
 ## Teaching
